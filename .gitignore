@@ -1,0 +1,6 @@
+# raw broker data never goes in this repo
+*.tsv
+activity*.csv
+*private*
+.DS_Store
+__pycache__/

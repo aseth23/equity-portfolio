@@ -1,0 +1,133 @@
+ticker,name,sleeve,weight_pct,return_pct
+VOO,Vanguard S&P 500 ETF,Core index & factor,5.90,13.9
+META,Meta Platforms,Mega-cap tech & platforms,5.89,5.2
+SPY,SPDR S&P 500 ETF Trust,Core index & factor,5.12,14.6
+SPCX,SpaceX,Defense & aerospace,3.86,-1.4
+GOOGL,Alphabet Class A,Mega-cap tech & platforms,3.54,-8.4
+AMZN,Amazon,Mega-cap tech & platforms,3.27,16.9
+NVDA,NVIDIA,Semis & AI infrastructure,2.77,-3.7
+MSFT,Microsoft,Mega-cap tech & platforms,2.63,32.0
+INTC,Intel,Semis & AI infrastructure,1.90,-47.9
+AMD,AMD,Semis & AI infrastructure,1.80,49.1
+AVGO,Broadcom,Semis & AI infrastructure,1.64,-19.4
+JPM,JPMorgan Chase,Financials,1.20,10.1
+PANW,Palo Alto Networks,Cybersecurity,1.13,-12.2
+MU,Micron Technology,Semis & AI infrastructure,1.09,-26.5
+APP,AppLovin,Mega-cap tech & platforms,1.08,41.1
+AAPL,Apple,Mega-cap tech & platforms,1.03,8.3
+BOXX,Alpha Architect 1-3 Month Box ETF,"Defensive, income & fixed income",1.01,0.3
+SCHD,Schwab US Dividend Equity ETF,"Defensive, income & fixed income",1.01,3.6
+QQQ,Invesco QQQ,Core index & factor,0.97,-6.0
+CRWD,CrowdStrike,Cybersecurity,0.90,-1.6
+TSM,Taiwan Semiconductor Manufacturing,Semis & AI infrastructure,0.90,16.6
+TEM,Tempus AI,Healthcare & biotech,0.85,12.5
+ROBN,T-Rex 2X Long HOOD ETF,Tactical (leveraged ETFs & options),0.84,-67.1
+SMH,VanEck Semiconductor ETF,Semis & AI infrastructure,0.83,71.5
+GE,General Electric,Defense & aerospace,0.82,-5.2
+VST,Vistra,"Power, grid & energy",0.73,-14.9
+UBER,Uber,Mega-cap tech & platforms,0.73,-3.2
+GLD,SPDR Gold Trust,Materials & critical minerals,0.65,4.9
+IWM,iShares Russell 2000 ETF,Core index & factor,0.64,-7.6
+DELL,Dell,Semis & AI infrastructure,0.61,104.1
+PHVS,Pharvaris,Healthcare & biotech,0.55,-8.4
+TQQQ,ProShares UltraPro QQQ,Tactical (leveraged ETFs & options),0.55,38.9
+PG,Procter & Gamble,"Defensive, income & fixed income",0.55,12.7
+BMY,Bristol-Myers Squibb,Healthcare & biotech,0.54,3.2
+RTX,RTX Corporation,Defense & aerospace,0.52,1.8
+BE,Bloom Energy,"Power, grid & energy",0.51,-34.4
+HII,Huntington Ingalls,Defense & aerospace,0.50,4.5
+AZN,AstraZeneca,Healthcare & biotech,0.48,20.5
+TXN,Texas Instruments,Semis & AI infrastructure,0.47,-11.4
+D,Dominion Energy,"Power, grid & energy",0.45,12.7
+SO,Southern,"Power, grid & energy",0.45,10.2
+GEN,Gen Digital,Cybersecurity,0.45,36.4
+PFE,Pfizer,Healthcare & biotech,0.43,8.1
+VIST,Vista Energy,"Power, grid & energy",0.43,-19.0
+TSLA,Tesla,Mega-cap tech & platforms,0.42,-5.0
+FCX,Freeport-McMoRan,Materials & critical minerals,0.42,-14.4
+COHR,Coherent,Semis & AI infrastructure,0.41,-36.5
+QUAL,iShares MSCI USA Quality Factor ETF,Core index & factor,0.41,-14.1
+OKTA,Okta,Cybersecurity,0.41,18.4
+HONA,Honeywell Aerospace,Defense & aerospace,0.40,0.3
+SOXX,iShares Semiconductor ETF,Semis & AI infrastructure,0.40,77.8
+BA,Boeing,Defense & aerospace,0.40,-8.9
+XLV,Health Care Select Sector SPDR ETF,Healthcare & biotech,0.40,15.0
+USMV,iShares MSCI USA Min Vol Factor ETF,Core index & factor,0.39,-1.8
+COWZ,Pacer US Cash Cows 100 ETF,Core index & factor,0.38,-1.6
+SARO,StandardAero,Defense & aerospace,0.38,37.2
+KTOS,Kratos Defense,Defense & aerospace,0.37,-21.5
+ALNY,Alnylam Pharmaceuticals,Healthcare & biotech,0.35,-4.6
+ORCL,Oracle,Mega-cap tech & platforms,0.33,-20.4
+SE,Sea Limited,Mega-cap tech & platforms,0.33,0.5
+BWXT,BWX Technologies,Defense & aerospace,0.33,-5.2
+TXT,Textron,Defense & aerospace,0.32,10.4
+DKNG,DraftKings,Mega-cap tech & platforms,0.31,-3.5
+ACM,AECOM,"Power, grid & energy",0.30,11.9
+VVX,V2X,Defense & aerospace,0.30,3.6
+NBIX,Neurocrine,Healthcare & biotech,0.30,6.9
+NU,Nu Holdings,Financials,0.30,0.0
+AIR,AAR,Defense & aerospace,0.29,4.0
+BCRX,BioCryst,Healthcare & biotech,0.28,-10.1
+WLDN,Willdan,"Power, grid & energy",0.28,-19.5
+TTMI,TTM Technologies,Semis & AI infrastructure,0.27,-34.5
+CAT,Caterpillar,"Power, grid & energy",0.27,-33.8
+GLW,Corning,Semis & AI infrastructure,0.26,-33.7
+DY,Dycom,"Power, grid & energy",0.25,-22.2
+TLT,iShares 20+ Year Treasury Bond ETF,"Defensive, income & fixed income",0.25,0.8
+MUU,Direxion Daily MU Bull 2X ETF,Tactical (leveraged ETFs & options),0.25,-43.3
+AMZU,Direxion Daily AMZN Bull 2X ETF,Tactical (leveraged ETFs & options),0.24,5.6
+UCTT,Ultra Clean,Semis & AI infrastructure,0.24,-29.3
+MRVL,Marvell Technology,Semis & AI infrastructure,0.23,-48.0
+MP,MP Materials,Materials & critical minerals,0.22,-33.9
+NVDU,Direxion Daily NVDA Bull 2X ETF,Tactical (leveraged ETFs & options),0.22,5.9
+HAWK,HawkEye 360,Defense & aerospace,0.22,-9.7
+FLY,Firefly Aerospace,Defense & aerospace,0.21,-6.4
+AKAM,Akamai,Cybersecurity,0.17,-7.2
+SNXX,Tradr 2X Long SNDK ETF,Tactical (leveraged ETFs & options),0.17,-70.2
+SNDX,Syndax Pharmaceuticals,Healthcare & biotech,0.17,-46.2
+PPTA,Perpetua Resources,Materials & critical minerals,0.16,-16.9
+JEPI,JPMorgan Equity Premium Income ETF,"Defensive, income & fixed income",0.16,-1.5
+LQD,iShares iBoxx Investment Grade Corporate Bond ETF,"Defensive, income & fixed income",0.16,2.3
+LLY,Eli Lilly,Healthcare & biotech,0.15,-4.4
+LAC,Lithium Americas,Materials & critical minerals,0.15,-34.8
+ONDS,Ondas,Defense & aerospace,0.15,-27.0
+KMLM,KraneShares Mount Lucas Managed Futures ETF,"Defensive, income & fixed income",0.15,-3.7
+WMT,Walmart,"Defensive, income & fixed income",0.14,1.4
+LHX,L3Harris,Defense & aerospace,0.13,-0.3
+JNJ,Johnson & Johnson,Healthcare & biotech,0.13,3.8
+XE,X-Energy,"Power, grid & energy",0.13,-35.0
+IBM,IBM,Mega-cap tech & platforms,0.12,4.2
+ITA,iShares US Aerospace & Defense ETF,Defense & aerospace,0.12,-10.8
+GFS,GlobalFoundries,Semis & AI infrastructure,0.11,-15.9
+UUUU,Energy Fuels,"Power, grid & energy",0.11,-42.4
+SNPS,Synopsys,Semis & AI infrastructure,0.11,-5.5
+VNQ,Vanguard US REIT ETF,"Defensive, income & fixed income",0.10,0.9
+GS,Goldman Sachs,Financials,0.10,-3.0
+ASML,ASML Holding,Semis & AI infrastructure,0.10,-18.4
+CRWV,CoreWeave,Semis & AI infrastructure,0.10,-46.2
+AR,Antero Resources,"Power, grid & energy",0.09,-14.6
+HOOG,Leverage Shares 2X Long HOOD ETF,Tactical (leveraged ETFs & options),0.09,-60.7
+GENB,Generate Biomedicines,Healthcare & biotech,0.08,-8.4
+LMT,Lockheed Martin,Defense & aerospace,0.08,8.4
+HOOX,Defiance Daily 2X Long HOOD ETF,Tactical (leveraged ETFs & options),0.08,-72.6
+ISRG,Intuitive Surgical,Healthcare & biotech,0.08,3.8
+QNT,Quantinuum,Quantum & crypto-linked,0.08,-27.8
+IBKR,Interactive Brokers,Financials,0.08,-2.0
+VRTX,Vertex Pharmaceuticals,Healthcare & biotech,0.08,-2.0
+NBIS,Nebius Group,Semis & AI infrastructure,0.07,-43.9
+WM,Waste Management,"Defensive, income & fixed income",0.07,0.6
+NOK,Nokia,Semis & AI infrastructure,0.07,-25.7
+LRCX,Lam Research,Semis & AI infrastructure,0.07,-35.2
+SGOV,iShares 0-3 Month Treasury Bond ETF,"Defensive, income & fixed income",0.06,0.0
+USAR,USA Rare Earth,Materials & critical minerals,0.05,-46.1
+DUK,Duke Energy,"Power, grid & energy",0.04,1.0
+PLTR,Palantir Technologies,Mega-cap tech & platforms,0.03,-12.4
+WULF,TeraWulf,Quantum & crypto-linked,0.03,-32.0
+IREN,IREN Limited,Quantum & crypto-linked,0.02,-46.9
+INFQ,Infleqtion,Quantum & crypto-linked,0.02,-20.0
+CIFR,Cipher Digital,Quantum & crypto-linked,0.02,-62.0
+RGTI,Rigetti Computing,Quantum & crypto-linked,0.02,-22.5
+DHT,DHT Holdings,"Defensive, income & fixed income",0.02,0.7
+QBTS,D-Wave Quantum,Quantum & crypto-linked,0.01,-39.8
+BTDR,Bitdeer Technologies,Quantum & crypto-linked,0.00,-66.2
+TE,T1 Energy,"Power, grid & energy",0.00,-78.2
