@@ -181,3 +181,19 @@ date,ticker,action,avg_price,reason
 2026-03-26,SPY,Buy,652.30,
 2026-03-26,VOO,Buy,600.62,
 2026-03-27,MSFT,Buy,360.58,
+2026-12-01,JAAA,Buy,50.49,Higher floating-rate yield than my cash; safest tranche of a CLO
+2026-12-01,ARCC,Buy,18.98,Private credit income near NAV; bought before the Dec 15 record date
+2026-12-01,APO,Buy,124.03,Cheapest big alt manager; Athene insurance model; half position
+2026-12-01,KKR,Buy,97.04,Record fee earnings while the stock sat near its lows; half position
+2026-12-01,JBBB,Buy,46.70,Mezz CLO debt near its 52-week low; half position
+2026-12-01,ROBN,Sell,12.74,Leveraged ETF; daily reset decay; harvested the loss
+2026-12-01,SNXX,Sell,2.13,Leveraged ETF; daily reset decay; harvested the loss
+2026-12-01,HOOX,Sell,14.31,Leveraged ETF; daily reset decay; harvested the loss
+2026-12-01,MUU,Sell,13.37,Leveraged ETF; daily reset decay; harvested the loss
+2026-12-01,HOOG,Sell,12.72,Leveraged ETF; daily reset decay; harvested the loss
+2026-12-01,NVDU,Sell,59.18,Leveraged ETF; daily reset decay; harvested the loss
+2026-12-02,VEA,Buy,68.06,Started international; cheaper than US stocks and less AI-heavy
+2026-12-02,OBDC,Buy,10.90,BDC at about 76% of NAV; dividend covered by earnings
+2026-12-02,ETN,Buy,351.86,Electrical gear for data centers; record backlog
+2026-12-02,XLV,Buy,183.88,Health care was underweight
+2026-12-02,NBIS,Buy,103.00,Small speculative AI cloud position; capped size
