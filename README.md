@@ -2,7 +2,7 @@
 
 This is my real-money Robinhood portfolio. I started investing in March 2025 and I'm putting it here to show how I actually invest: what I own, what I've bought and sold, and what's worked and what hasn't. I only show percentages here, not dollar amounts.
 
-As of December 2, 2026. Not investment advice.
+As of December 2, 2026 (holdings snapshot); trades through December 4. Not investment advice.
 
 ## How I invest
 
@@ -47,6 +47,16 @@ Here's how everything breaks down right now:
 - **Added a second BDC.** Bought OBDC at about 76% of its NAV after comparing seven BDCs.
 - **Added data center power.** Bought ETN, which sells the electrical gear data centers need without being a pure AI stock.
 - **Added to health care** (XLV) and bought back a **small, speculative NBIS** position at a much lower price than before.
+
+**December 4, 2026**
+
+AI and chip stocks sold off (Nvidia fell about 8% on a report that its quarterly filing will be late), and the November jobs report was weak. I used it to add to the parts of the portfolio that are furthest below target, not to buy more AI.
+
+- **Added to the index core** (VOO) with the S&P about 6% below its high.
+- **Added to Alphabet** (GOOGL), about 19x next year's earnings and 30% off its high.
+- **Started a small Snowflake position** (SNOW). I set a $300 entry before its earnings and waited for the post-earnings jump to fade.
+- **Added to international** (VEA), still my biggest gap versus target.
+- No options. The Fed is expected to raise rates on December 9, so I'm keeping cash for the rest of my credit and financials buys after that.
 
 ## Where I want to be by the end of 2027
 
@@ -159,7 +169,7 @@ That covers my biggest positions and everything I bought this week. I'm adding t
 - [`trades/trade_log.csv`](trades/trade_log.csv): my buys and sells for everything I currently hold, one line per stock per day. I'm filling in the reason column as I go.
 - [`trades/exits.csv`](trades/exits.csv): my 10 biggest positions that I fully sold, plus the leveraged ETFs I sold on December 1, 2026, with the rough return on each and why I sold.
 
-Right now this covers March 2025 to March 2026, plus everything I bought and sold on December 1 and 2, 2026. I'm adding April to November 2026 next.
+Right now this covers March 2025 to March 2026, plus everything I bought and sold from December 1 to 4, 2026. I'm adding April to November 2026 next.
 
 **Options:** in 2025 I traded a lot of short-term options and did some day trading. I didn't list every one of those trades here, but overall they lost money. The main thing I learned is that I can't hold options the way I hold shares. Now I take profits fast. If I have 3 contracts and they're all up, I sell half.
 
