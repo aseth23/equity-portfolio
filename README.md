@@ -19,6 +19,7 @@ My rules:
 - No leverage and no margin
 - Options only around a specific dated event, and kept small
 - If I see a stock on X, I wait 48 hours before buying it
+- No trades between 8 PM and 9:30 AM ET. US stocks started trading 23 hours a day in December 2026, and overnight prices are thin and jumpy. If I want something overnight, I set a limit order during the day and let it fill
 - Every quarter I compare the portfolio to VOO and rebalance toward my targets
 
 Here's how everything breaks down right now:
