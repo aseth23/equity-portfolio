@@ -1,0 +1,113 @@
+ticker,name,sleeve,weight_pct,return_pct
+VOO,Vanguard S&P 500 ETF,Core index & factor,6.89,7.0
+META,Meta Platforms,Mega-cap tech & platforms,6.68,18.0
+JAAA,Janus Henderson AAA CLO ETF,Credit & income,5.22,0.2
+SPY,SPDR S&P 500 ETF Trust,Core index & factor,4.98,9.9
+SPCX,SpaceX,Defense & aerospace,4.11,3.1
+TTWO,Take-Two Interactive Software,Mega-cap tech & platforms,4.07,1.6
+GOOGL,Alphabet Class A,Mega-cap tech & platforms,3.81,-13.1
+AMZN,Amazon,Mega-cap tech & platforms,3.17,12.2
+VEA,Vanguard FTSE Developed Markets ETF,International,2.89,-3.0
+NVDA,NVIDIA,Semis & AI infrastructure,2.52,-30.8
+MSFT,Microsoft,Mega-cap tech & platforms,2.16,8.6
+AVGO,Broadcom,Semis & AI infrastructure,1.94,-3.0
+AMD,AMD,Semis & AI infrastructure,1.82,28.3
+BOXX,Alpha Architect 1-3 Month Box ETF,"Defensive, income & fixed income",1.67,0.4
+JPM,JPMorgan Chase,Financials,1.63,-0.3
+PANW,Palo Alto Networks,Cybersecurity,1.60,22.6
+SCHD,Schwab US Dividend Equity ETF,"Defensive, income & fixed income",1.53,0.0
+ARCC,Ares Capital,Credit & income,1.36,-2.3
+MU,Micron Technology,Semis & AI infrastructure,1.23,-17.8
+APO,Apollo Global Management,Financials,1.17,-6.0
+BMY,Bristol-Myers Squibb,Healthcare & biotech,1.05,0.0
+AAPL,Apple,Mega-cap tech & platforms,1.03,6.8
+CRWD,CrowdStrike Holdings,Cybersecurity,0.97,3.8
+QQQ,Invesco QQQ,Core index & factor,0.96,-8.2
+KKR,KKR & Co,Financials,0.95,-3.4
+JBBB,Janus Henderson B-BBB CLO ETF,Credit & income,0.90,0.0
+GE,General Electric,Defense & aerospace,0.89,1.6
+TSM,Taiwan Semiconductor Manufacturing,Semis & AI infrastructure,0.84,-0.2
+OBDC,Blue Owl Capital Corporation,Credit & income,0.83,-5.5
+ANT,Anthropic,Mega-cap tech & platforms,0.79,47.7
+SMH,VanEck Semiconductor ETF,Semis & AI infrastructure,0.78,60.0
+VST,Vistra,"Power, grid & energy",0.75,-13.9
+XLV,State Street Health Care Select Sector SPDR ETF,Healthcare & biotech,0.70,4.7
+SCHY,Schwab International Dividend Equity ETF,International,0.68,1.4
+APP,AppLovin,Mega-cap tech & platforms,0.67,61.0
+UBER,Uber,Mega-cap tech & platforms,0.65,-15.1
+TEM,Tempus AI,Healthcare & biotech,0.62,-18.6
+IWM,iShares Russell 2000 ETF,Core index & factor,0.62,-11.4
+GLD,SPDR Gold Trust,Materials & critical minerals,0.60,-5.2
+PG,Procter & Gamble,"Defensive, income & fixed income",0.58,17.0
+CRS,Carpenter Technology,Defense & aerospace,0.56,19.8
+KTOS,Kratos Defense & Security Solutions,Defense & aerospace,0.55,-17.5
+DELL,Dell,Semis & AI infrastructure,0.54,84.1
+BE,Bloom Energy,"Power, grid & energy",0.53,-33.1
+INTC,Intel,Semis & AI infrastructure,0.50,-40.5
+TQQQ,ProShares UltraPro QQQ,Tactical (leveraged ETFs & options),0.49,22.6
+AZN,AstraZeneca,Healthcare & biotech,0.48,19.1
+TXN,Texas Instruments,Semis & AI infrastructure,0.48,-11.2
+ETN,Eaton,"Power, grid & energy",0.48,-8.9
+OKTA,Okta,Cybersecurity,0.48,36.2
+SO,Southern,"Power, grid & energy",0.47,12.3
+SNOW,Snowflake,Mega-cap tech & platforms,0.47,-11.2
+COHR,Coherent,Semis & AI infrastructure,0.46,-14.1
+RTX,RTX Corporation,Defense & aerospace,0.46,9.4
+QUAL,iShares MSCI USA Quality Factor ETF,Core index & factor,0.46,-5.1
+NBIS,Nebius Group,Semis & AI infrastructure,0.45,-17.3
+D,Dominion Energy,"Power, grid & energy",0.43,4.0
+HONA,Honeywell Aerospace,Defense & aerospace,0.43,4.9
+PFE,Pfizer,Healthcare & biotech,0.42,2.2
+SOXX,iShares Semiconductor ETF,Semis & AI infrastructure,0.40,76.2
+ALNY,Alnylam Pharmaceuticals,Healthcare & biotech,0.40,7.6
+TTMI,TTM Technologies,Semis & AI infrastructure,0.40,-32.4
+USMV,iShares MSCI USA Min Vol Factor ETF,Core index & factor,0.40,-2.8
+NFLX,Netflix,Mega-cap tech & platforms,0.39,3.4
+TSLA,Tesla,Mega-cap tech & platforms,0.39,-6.5
+VIST,Vista Energy,"Power, grid & energy",0.37,-30.3
+COWZ,Pacer US Cash Cows 100 ETF,Core index & factor,0.37,-5.5
+BWXT,BWX Technologies,Defense & aerospace,0.36,-0.4
+NU,Nu,Financials,0.33,4.2
+SMTC,Semtech,Semis & AI infrastructure,0.32,26.9
+TXT,Textron,Defense & aerospace,0.32,5.8
+SE,Sea Limited,Mega-cap tech & platforms,0.32,-5.7
+AIR,AAR,Defense & aerospace,0.29,4.6
+FCX,Freeport-McMoRan,Materials & critical minerals,0.29,-27.1
+ORCL,Oracle,Mega-cap tech & platforms,0.29,-32.3
+HAWK,HawkEye 360,Defense & aerospace,0.29,15.1
+DKNG,DraftKings,Mega-cap tech & platforms,0.28,-13.2
+PGEN,Precigen,Healthcare & biotech,0.28,-1.6
+FPS,Forgent Power Solutions,"Power, grid & energy",0.27,0.8
+BCRX,BioCryst,Healthcare & biotech,0.26,-16.1
+IDYA,IDEAYA Biosciences,Healthcare & biotech,0.26,-6.3
+CAT,Caterpillar,"Power, grid & energy",0.26,-36.9
+GLW,Corning,Semis & AI infrastructure,0.26,-35.6
+TLT,iShares 20+ Year Treasury Bond ETF,"Defensive, income & fixed income",0.25,0.9
+BA,Boeing,Defense & aerospace,0.25,-13.9
+DAN,Dana,Industrials & other,0.24,-14.3
+AKAM,Akamai,Cybersecurity,0.23,21.5
+MRVL,Marvell Technology,Semis & AI infrastructure,0.23,-36.3
+AMZU,Direxion Daily AMZN Bull 2X ETF,Tactical (leveraged ETFs & options),0.23,-3.2
+DY,Dycom,"Power, grid & energy",0.21,-35.1
+UCTT,Ultra Clean,Semis & AI infrastructure,0.21,-38.5
+BHF,Brighthouse Financial,Financials,0.20,-40.3
+CLBT,Cellebrite,Cybersecurity,0.20,2.4
+VG,Venture Global,"Power, grid & energy",0.18,-19.9
+RDW,Redwire,Defense & aerospace,0.17,-19.0
+LLY,Eli Lilly,Healthcare & biotech,0.17,-4.2
+JEPI,JPMorgan Equity Premium Income,"Defensive, income & fixed income",0.16,-3.5
+LQD,iShares iBoxx $ Investment Grade Corporate Bond ETF,"Defensive, income & fixed income",0.16,0.3
+KMLM,KraneShares Mount Lucas Managed Futures Index Strategy ETF,"Defensive, income & fixed income",0.15,-4.6
+WMT,Walmart,"Defensive, income & fixed income",0.14,-0.4
+PPTA,Perpetua Resources,Materials & critical minerals,0.14,-29.3
+JNJ,Johnson & Johnson,Healthcare & biotech,0.12,-3.2
+VNQ,Vanguard US REIT fund,"Defensive, income & fixed income",0.10,0.1
+XE,X-Energy,"Power, grid & energy",0.10,-51.5
+LRCX,Lam Research Corp,Semis & AI infrastructure,0.09,-33.8
+UUUU,Energy Fuels,"Power, grid & energy",0.09,-54.6
+WM,Waste Management,"Defensive, income & fixed income",0.07,2.0
+ASML,ASML Holding NV,Semis & AI infrastructure,0.07,-24.4
+DUK,Duke Energy,"Power, grid & energy",0.04,-0.2
+DHT,DHT Holdings,"Defensive, income & fixed income",0.02,3.2
+BTDR,Bitdeer Technologies,Quantum & crypto-linked,0.00,-82.9
+TE,T1 Energy,"Power, grid & energy",0.00,-90.3
