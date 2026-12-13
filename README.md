@@ -176,7 +176,7 @@ Why I own each position, the numbers I watch, the risks, and what would make me 
 | [ETN](theses/ETN.md) | Electrical gear for data centers | Power, grid & energy |
 | [NBIS](theses/NBIS.md) | AI cloud (my one speculative bet) | Semis & AI infrastructure |
 
-That covers my biggest positions and everything I bought this week. I'm adding the rest over time. If you want to see how a CLO works from the inside, I also built a [CLO waterfall model](https://github.com/aseth23/clo-waterfall-model).
+That covers my biggest positions and most of what I bought in December. SNOW, SCHY, SCHD, JPM and XLV are next. If you want to see how a CLO works from the inside, I also built a [CLO waterfall model](https://github.com/aseth23/clo-waterfall-model).
 
 ## Trades
 
