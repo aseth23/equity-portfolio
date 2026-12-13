@@ -62,7 +62,7 @@ AI and chip stocks sold off (Nvidia fell about 8% on a report that its quarterly
 **December 7, 2026**
 
 - **Added to international** again (VEA) on a down day. It's still my biggest gap versus target.
-- **Bought one Anthropic (ANT) call option**, a $135 call expiring February 19, 2027. It's bigger than my usual option size, so I set the exit before I bought: a sell order at $19, out if it loses half, and out by January 15 either way.
+- **Bought one Anthropic (ANT) call option**, a $135 call expiring February 19, 2027. On December 4, when AI stocks sold off and Nvidia fell about 8%, Anthropic closed up about 4%. To me that showed it's one of the key players in AI. It's bigger than my usual option size, so I set the exit before I bought: a sell order at $19, out if it loses half, and out by January 15 either way.
 
 **December 11, 2026**
 
