@@ -21,3 +21,5 @@ I wouldn't. My target is about 15% of the portfolio in international, so I'll ke
 
 ## Log
 - 2026-12-02: bought my first position
+- 2026-12-04: added 7 shares while building toward 15% international
+- 2026-12-07: added 3 shares on a down day; still my biggest gap versus target

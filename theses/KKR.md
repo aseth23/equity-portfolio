@@ -23,3 +23,4 @@ If fee-related earnings growth stalls, or the insurance earnings keep falling.
 
 ## Log
 - 2026-12-01: bought half of my planned position. Second half after the Dec 9 Fed meeting.
+- 2026-12-11: bought the second half at $89.53, about 8% below my first buy, after the Fed raised rates on Dec 9.

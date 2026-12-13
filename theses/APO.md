@@ -25,3 +25,4 @@ If fee-related earnings stop growing or Athene's spread keeps shrinking for seve
 
 ## Log
 - 2026-12-01: bought half of my planned position. The stock had just bounced hard, so the rest waits until after the Dec 9 Fed meeting.
+- 2026-12-11: bought the second half at $112.17, about 10% below my first buy, after the Fed raised rates on Dec 9.

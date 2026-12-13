@@ -2,7 +2,7 @@
 
 This is my real-money Robinhood portfolio. I started investing in March 2025 and I'm putting it here to show how I actually invest: what I own, what I've bought and sold, and what's worked and what hasn't. I only show percentages here, not dollar amounts.
 
-As of December 2, 2026 (holdings snapshot); trades through December 4. Not investment advice.
+As of December 2, 2026 (holdings snapshot); trades through December 11. Not investment advice.
 
 ## How I invest
 
@@ -32,7 +32,7 @@ Here's how everything breaks down right now:
 - **Tactical:** two leveraged ETFs left, under 1% of the account. I'm selling these before the end of the year.
 - **Cash:** sitting in high-yield cash
 
-## What changed this week
+## What changed recently
 
 **December 1, 2026**
 
@@ -58,6 +58,19 @@ AI and chip stocks sold off (Nvidia fell about 8% on a report that its quarterly
 - **Started a small Snowflake position** (SNOW). I set a $300 entry before its earnings and waited for the post-earnings jump to fade.
 - **Added to international** (VEA), still my biggest gap versus target.
 - No options. The Fed is expected to raise rates on December 9, so I'm keeping cash for the rest of my credit and financials buys after that.
+
+**December 7, 2026**
+
+- **Added to international** again (VEA) on a down day. It's still my biggest gap versus target.
+- **Bought one Anthropic (ANT) call option**, a $135 call expiring February 19, 2027. It's bigger than my usual option size, so I set the exit before I bought: a sell order at $19, out if it loses half, and out by January 15 either way.
+
+**December 11, 2026**
+
+The Fed raised rates a quarter point on December 9, to 4.00% to 4.25%, and said more hikes are likely. I waited for that meeting before finishing my financials buys.
+
+- **Finished my APO and KKR positions.** I bought the second half of each, about 10% and 8% below my first buys on December 1.
+- **Added to JPMorgan** (JPM), the biggest US bank. It reports earnings January 14.
+- **Added dividend income.** Added to SCHD (US dividend stocks) and started SCHY, about 100 high-dividend stocks outside the US. SCHY helps two targets at once: international and income.
 
 ## Where I want to be by the end of 2027
 
@@ -140,7 +153,7 @@ Starting point gets recorded on December 31, 2026. The first comparison comes at
 
 Full position list: [`data/holdings_2026-12-02.csv`](data/holdings_2026-12-02.csv). The November 8 snapshot is still in `data/` so you can compare.
 
-Returns are current price vs. my average cost on stocks I still own. Stuff I already sold is in the trades section below. I don't hold any options right now.
+Returns are current price vs. my average cost on stocks I still own. Stuff I already sold is in the trades section below. The only option I hold right now is the ANT call from December 7.
 
 ## Theses
 
@@ -170,7 +183,7 @@ That covers my biggest positions and everything I bought this week. I'm adding t
 - [`trades/trade_log.csv`](trades/trade_log.csv): my buys and sells for everything I currently hold, one line per stock per day. I'm filling in the reason column as I go.
 - [`trades/exits.csv`](trades/exits.csv): my 10 biggest positions that I fully sold, plus the leveraged ETFs I sold on December 1, 2026, with the rough return on each and why I sold.
 
-Right now this covers March 2025 to March 2026, plus everything I bought and sold from December 1 to 4, 2026. I'm adding April to November 2026 next.
+Right now this covers March 2025 to March 2026, plus everything I bought and sold from December 1 to 11, 2026. Option trades are described in the README, not the CSV. I'm adding April to November 2026 next.
 
 **Options:** in 2025 I traded a lot of short-term options and did some day trading. I didn't list every one of those trades here, but overall they lost money. The main thing I learned is that I can't hold options the way I hold shares. Now I take profits fast. If I have 3 contracts and they're all up, I sell half.
 
