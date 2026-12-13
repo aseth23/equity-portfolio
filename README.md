@@ -175,15 +175,20 @@ Why I own each position, the numbers I watch, the risks, and what would make me 
 | [VEA](theses/VEA.md) | Developed markets ex-US | International |
 | [ETN](theses/ETN.md) | Electrical gear for data centers | Power, grid & energy |
 | [NBIS](theses/NBIS.md) | AI cloud (my one speculative bet) | Semis & AI infrastructure |
+| [JPM](theses/JPM.md) | Biggest US bank | Financials |
+| [SNOW](theses/SNOW.md) | Cloud data platform | Mega-cap tech & platforms |
+| [SCHD](theses/SCHD.md) | US dividend stocks | Defensive, income & fixed income |
+| [SCHY](theses/SCHY.md) | High-dividend stocks outside the US | International |
+| [XLV](theses/XLV.md) | US health care stocks | Healthcare & biotech |
 
-That covers my biggest positions and most of what I bought in December. SNOW, SCHY, SCHD, JPM and XLV are next. If you want to see how a CLO works from the inside, I also built a [CLO waterfall model](https://github.com/aseth23/clo-waterfall-model).
+That covers my biggest positions and everything I bought in December. I'm adding the rest over time. If you want to see how a CLO works from the inside, I also built a [CLO waterfall model](https://github.com/aseth23/clo-waterfall-model).
 
 ## Trades
 
 - [`trades/trade_log.csv`](trades/trade_log.csv): my buys and sells for everything I currently hold, one line per stock per day. I'm filling in the reason column as I go.
 - [`trades/exits.csv`](trades/exits.csv): my 10 biggest positions that I fully sold, plus the leveraged ETFs I sold on December 1, 2026, with the rough return on each and why I sold.
 
-Right now this covers March 2025 to March 2026, plus everything I bought and sold from December 1 to 11, 2026. Option trades are described in the README, not the CSV. I'm adding April to November 2026 next.
+It covers my whole history, March 2025 to December 11, 2026. It includes trades my Autopilot portfolios made, so most rows don't have a reason. I write a reason for trades I make myself. Option trades are described in the README, not the CSV.
 
 **Options:** in 2025 I traded a lot of short-term options and did some day trading. I didn't list every one of those trades here, but overall they lost money. The main thing I learned is that I can't hold options the way I hold shares. Now I take profits fast. If I have 3 contracts and they're all up, I sell half.
 

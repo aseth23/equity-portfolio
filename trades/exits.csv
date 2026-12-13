@@ -1,17 +1,17 @@
 ticker,first_buy,final_sell,realized_return_pct,why_i_sold
+SOXL,2025-05-15,2026-06-03,+1095.5,
+SOFI,2025-05-09,2026-06-03,+20.4,
 HOOD,2025-03-20,2026-02-03,+36.0,"Took profits, it was lagging my other stocks"
-TTWO,2025-05-09,2025-08-11,+1.9,
-SOFI,2025-05-09,2025-07-29,+39.7,"Took profits, it was lagging my other stocks"
 BLSH,2025-08-13,2025-09-17,+45.9,"Took profits, it was lagging my other stocks"
+SGOV,2026-08-03,2026-10-21,+0.1,
+UNH,2026-01-26,2026-10-12,+24.6,
 CRCL,2025-06-18,2025-06-26,+0.7,
+MAGS,2026-03-27,2026-06-04,+22.9,
 COIN,2025-06-20,2025-09-24,-7.0,
 KLAR,2025-09-10,2025-09-17,+10.9,
-SMCI,2025-06-13,2025-07-28,+19.1,
-SHOP,2025-04-04,2025-08-06,+61.7,"Took profits, it was lagging my other stocks"
-SNDK,2025-09-24,2025-10-01,+20.1,
-ROBN,,2026-12-01,-72.7,"2x leveraged ETF. Daily resets ate it while HOOD chopped around. Sold to harvest the loss and stop the bleeding"
-SNXX,,2026-12-01,-80.4,"2x leveraged ETF on SanDisk. Same daily reset problem. Sold for the tax loss"
-HOOX,,2026-12-01,-77.7,"Another 2x HOOD fund, the same bet as ROBN. Sold for the tax loss"
-HOOG,,2026-12-01,-67.3,"Another 2x HOOD fund, the same bet as ROBN. Sold for the tax loss"
-MUU,,2026-12-01,-44.6,"2x leveraged Micron. I still own MU shares, so this was doubling up. Sold for the tax loss"
-NVDU,,2026-12-01,-28.9,"2x leveraged NVDA. I own NVDA shares directly. Sold for the tax loss"
+ROBN,2025-06-20,2026-12-01,-72.7,2x leveraged ETF. Daily resets ate it while HOOD chopped around. Sold to harvest the loss and stop the bleeding
+SNXX,2026-08-03,2026-12-01,-80.4,2x leveraged ETF on SanDisk. Same daily reset problem. Sold for the tax loss
+HOOX,2025-07-09,2026-12-01,-77.7,"Another 2x HOOD fund, the same bet as ROBN. Sold for the tax loss"
+HOOG,2025-06-11,2026-12-01,-67.3,"Another 2x HOOD fund, the same bet as ROBN. Sold for the tax loss"
+MUU,2026-08-03,2026-12-01,-44.6,"2x leveraged Micron. I still own MU shares, so this was doubling up. Sold for the tax loss"
+NVDU,2025-06-13,2026-12-01,-28.9,2x leveraged NVDA. I own NVDA shares directly. Sold for the tax loss
