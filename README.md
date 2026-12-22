@@ -74,7 +74,7 @@ I planned for this Fed meeting ahead of time. On December 2, my APO and KKR writ
 
 **December 14, 2026**
 
-- **Sold my ANT call option** for about a 21% gain, one week after I bought it. That was below my $19 target. I kept the shares.
+- **Sold my ANT call option** for about a 21% gain, one week after I bought it. That was below my $19 target. The call had been down a lot before that, so once it was up I got nervous that it would drop again and took the gain. On December 18 the stock closed high enough that my $19 order would have filled. I kept the shares.
 
 **December 22, 2026**
 
@@ -211,6 +211,7 @@ I'd rather show this than hide it.
 - **I copied portfolios too late.** Autopilot portfolios copy public filings, and those come out weeks or months after the trades. Two of the ones I followed were down about 26% and 31% when I stopped them, while the market barely moved. Now I do my own research before I buy anything.
 - **I traded short-term options in 2025.** Overall they lost money. Now I only use options around a specific dated event, keep them small, and take profits fast. My TTWO call around the GTA 6 launch is the one that worked.
 - **I chased AI stocks after big runs.** I bought NBIS near $230 and some NVDA and INTC well above where they trade now. The lesson is to look at what I'm paying, not just how good the story sounds.
+- **I sold my ANT call on nerves.** I set a $19 target when I bought it, then sold at a 21% gain because I was scared of giving it back. Four days later it would have hit the target. Making money doesn't mean I followed my plan. On my next option I set the exits up front and put the sell order in the same day.
 - **I owned too many tiny positions.** At one point I had 135. A lot of them were too small to matter and I couldn't explain why I owned them. I'm working that number down.
 
 ## What's in here
