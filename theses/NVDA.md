@@ -1,6 +1,6 @@
 # NVDA: NVIDIA
 
-**Sleeve:** Semis & AI infrastructure | **First bought:** 2025-04-07 | **Weight (snapshot):** 2.9% | **Return (snapshot):** -18.2%
+**Sleeve:** Semis & AI infrastructure | **First bought:** 2025-04-07 | **Weight (snapshot):** 2.5% | **Return (snapshot):** -27.2%
 
 ## What the business does
 Makes the GPUs almost every AI data center runs on, plus the networking and software around them.
@@ -17,12 +17,13 @@ I'll be honest: I bought most of it higher, during the run-up, and I'm down on i
 
 ## Risks
 - If AI spending slows, its growth slows with it
-- In November the board removed Jensen Huang as CEO and then reinstated him, and he testified to Congress. That's a governance risk.
-- Export controls on China, and talk of a government stake
+- In November the board removed Jensen Huang as CEO and then reinstated him, and he testified to Congress. That's a governance risk. In December the company also disclosed material weaknesses in its internal controls.
+- Export controls on China (Congress passed a bill tightening them on December 21, 2026), and talk of a government stake
 
 ## What would make me sell
-If the hyperscalers cut their capex plans, or the leadership situation gets worse. I won't add more since AI is already a big part of my portfolio.
+If the hyperscalers cut their capex plans, or the leadership situation gets worse. I won't add more shares since AI is already a big part of my portfolio.
 
 ## Log
 - 2025-04-07: first bought during the April 2025 selloff
 - Later: added at much higher prices, which is why my average cost is above today's price
+- 2026-12-22: bought a $150 call expiring April 16, 2027, instead of more shares. I think earnings stay strong and the leadership scandal fades. I sell at +50% or -50%.
