@@ -2,7 +2,7 @@
 
 This is my real-money Robinhood portfolio. I started investing in March 2025 and I'm putting it here to show how I actually invest: what I own, what I've bought and sold, and what's worked and what hasn't. I only show percentages here, not dollar amounts.
 
-As of December 30, 2026 (holdings and trades, priced around midday). Not investment advice.
+As of December 30, 2026 (holdings and trades, priced mid-afternoon). Not investment advice.
 
 ## How I invest
 
@@ -97,20 +97,23 @@ Congress sent a bill limiting AI chip exports to China to the president, and chi
 **December 30, 2026**
 
 - **Bought a SpaceX call option** ($155 strike, expires February 5, 2027). The stock was down about 3% after a New York Times report about how its Grok chatbot was trained, and I saw that as a buying opportunity. I already own the shares. This one doesn't fit my usual rules: it's shorter than I normally go, and it's my second option open at the same time. I put in the sell order at +50% the same day, and I'll sell by hand if it's down 50%.
+- **Closed two more Autopilot portfolios** (Pelosi Tracker+ and the Claude Portfolio). One was mostly big tech I already own, and the other was about 20 small positions. That took me from 108 positions to 89, and individual stocks from about 61% to about 46%.
+- **Put most of that money into a US value fund (VTV) and international (SCHY).** VTV leans toward banks, health care, energy and staples, where I'm light. I kept the rest in cash.
+- **Lowered the sell price on my NVDA call** to about a 29% gain, from 50%. I'd rather have a better chance at a smaller gain. My exit on the downside didn't change.
 
 ## Where I want to be by the end of 2027
 
 | | Now | Target |
 |---|---:|---:|
-| US index funds | 15.4% | 30% |
-| International funds | 3.7% | 15% |
+| US index funds | 23.6% | 30% |
+| International funds | 8.5% | 15% |
 | Credit & income | 7.9% | 15% |
-| Individual stocks | about 61% | 25% |
+| Individual stocks | about 46% | 25% |
 | Bonds | 1.6% | 5% |
-| Cash and cash-like | about 3.5% | 10% |
-| Number of positions | 108 | 40 or fewer |
+| Cash and cash-like | about 5% | 10% |
+| Number of positions | 89 | 40 or fewer |
 
-New money goes to whatever is furthest below its target first. I started cutting the position count in December, and the bigger cleanup comes at my January review. Cash is about 3.5% counting BOXX, a short-term Treasury-like ETF, so it is still well below target.
+New money goes to whatever is furthest below its target first. I started cutting the position count in December, and the bigger cleanup comes at my January review. Cash is about 5% counting BOXX, a short-term Treasury-like ETF, so it is still well below target.
 
 ## Track record vs VOO
 
@@ -132,48 +135,47 @@ Starting point gets recorded on December 31, 2026. The first comparison comes at
 
 | Positions | Invested | Cash | Unrealized return on current holdings | Winners / losers | Top 10 weight |
 |---|---|---|---|---|---|
-| 108 | 98.0% | 2.0% | +2.3% | 46 / 60 | 43.5% |
+| 89 | 94.9% | 5.1% | +2.1% | 41 / 46 | 50.8% |
 
 ### Sleeves
 
 | Sleeve | Positions | Weight | Return |
 |---|---:|---:|---:|
-| Mega-cap tech & platforms | 14 | 23.3% | +7.0% |
-| Core index & factor | 7 | 15.4% | +7.4% |
-| Semis & AI infrastructure | 17 | 12.4% | -6.5% |
-| Defense & aerospace | 14 | 9.1% | +3.9% |
-| Credit & income | 4 | 7.9% | -1.2% |
-| Defensive, income & fixed income | 12 | 5.7% | +1.9% |
-| Healthcare & biotech | 11 | 4.5% | -1.8% |
-| Power, grid & energy | 13 | 4.3% | -12.1% |
-| Financials | 4 | 3.9% | -0.3% |
-| International | 2 | 3.7% | -2.4% |
-| Cybersecurity | 4 | 3.7% | +41.4% |
-| Tactical (leveraged ETFs & options) | 2 | 2.8% | +1.7% |
-| Materials & critical minerals | 3 | 0.9% | -20.3% |
-| Industrials & other | 1 | 0.2% | -6.7% |
-| Cash (high-yield sweep) |  | 2.0% |  |
+| Core index & factor | 8 | 23.6% | +4.4% |
+| Mega-cap tech & platforms | 12 | 19.7% | +6.1% |
+| Semis & AI infrastructure | 14 | 9.1% | -1.6% |
+| Defense & aerospace | 14 | 8.8% | +3.1% |
+| International | 2 | 8.5% | -1.1% |
+| Credit & income | 4 | 7.9% | -1.3% |
+| Defensive, income & fixed income | 12 | 4.6% | +2.1% |
+| Financials | 3 | 3.6% | -1.2% |
+| Healthcare & biotech | 6 | 2.7% | +0.0% |
+| Tactical (leveraged ETFs & options) | 2 | 2.7% | -3.1% |
+| Power, grid & energy | 7 | 2.0% | -8.2% |
+| Materials & critical minerals | 3 | 0.9% | -20.2% |
+| Cybersecurity | 2 | 0.8% | +53.2% |
+| Cash (high-yield sweep) |  | 5.1% |  |
 | Crypto | 3 | 0.0% |  |
 
 ### Top 15 positions
 
 | # | Ticker | Name | Sleeve | Weight | Return |
 |---:|---|---|---|---:|---:|
-| 1 | VOO | Vanguard S&P 500 ETF | Core index & factor | 7.9% | +8.7% |
-| 2 | META | Meta Platforms | Mega-cap tech & platforms | 6.3% | +20.4% |
-| 3 | JAAA | Janus Henderson AAA CLO ETF | Credit & income | 4.9% | -0.0% |
-| 4 | SPY | SPDR S&P 500 ETF Trust | Core index & factor | 4.9% | +13.5% |
-| 5 | SPCX | SpaceX | Defense & aerospace | 4.4% | +6.5% |
-| 6 | GOOGL | Alphabet Class A | Mega-cap tech & platforms | 3.6% | -9.8% |
-| 7 | TTWO | Take-Two Interactive Software | Mega-cap tech & platforms | 3.4% | -9.5% |
-| 8 | AMZN | Amazon | Mega-cap tech & platforms | 3.1% | +20.3% |
-| 9 | VEA | Vanguard FTSE Developed Markets ETF | International | 2.8% | -3.3% |
-| 10 | NVDA | NVIDIA | Semis & AI infrastructure | 2.3% | -29.2% |
-| 11 | MSFT | Microsoft | Mega-cap tech & platforms | 1.9% | +10.2% |
-| 12 | AVGO | Broadcom | Semis & AI infrastructure | 1.9% | +9.8% |
-| 13 | PANW | Palo Alto Networks | Cybersecurity | 1.8% | +47.3% |
-| 14 | AMD | AMD | Semis & AI infrastructure | 1.6% | +31.7% |
-| 15 | JPM | JPMorgan Chase | Financials | 1.6% | +1.2% |
+| 1 | VTV | Vanguard Value ETF | Core index & factor | 8.1% | -0.0% |
+| 2 | VOO | Vanguard S&P 500 ETF | Core index & factor | 7.9% | +8.1% |
+| 3 | META | Meta Platforms | Mega-cap tech & platforms | 6.3% | +19.5% |
+| 4 | SCHY | Schwab International Dividend Equity ETF | International | 5.7% | +0.0% |
+| 5 | JAAA | Janus Henderson AAA CLO ETF | Credit & income | 5.0% | -0.0% |
+| 6 | SPY | SPDR S&P 500 ETF Trust | Core index & factor | 4.9% | +12.9% |
+| 7 | SPCX | SpaceX | Defense & aerospace | 4.0% | +5.5% |
+| 8 | TTWO | Take-Two Interactive Software | Mega-cap tech & platforms | 3.4% | -10.3% |
+| 9 | VEA | Vanguard FTSE Developed Markets ETF | International | 2.8% | -3.4% |
+| 10 | GOOGL | Alphabet Class A | Mega-cap tech & platforms | 2.7% | -13.0% |
+| 11 | AMZN | Amazon | Mega-cap tech & platforms | 2.3% | +15.8% |
+| 12 | NVDA | NVIDIA | Semis & AI infrastructure | 1.7% | -27.3% |
+| 13 | JPM | JPMorgan Chase | Financials | 1.6% | +1.0% |
+| 14 | AMD | AMD | Semis & AI infrastructure | 1.6% | +30.1% |
+| 15 | MSFT | Microsoft | Mega-cap tech & platforms | 1.5% | +5.5% |
 <!-- TABLES:END -->
 
 Full position list: [`data/holdings_2026-12-30.csv`](data/holdings_2026-12-30.csv). The November 8, December 2, December 11 and December 22 snapshots are still in `data/` so you can compare.

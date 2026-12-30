@@ -1,6 +1,6 @@
 # NVDA: NVIDIA
 
-**Sleeve:** Semis & AI infrastructure | **First bought:** 2025-04-07 | **Weight (snapshot):** 2.3% | **Return (snapshot):** -29.2%
+**Sleeve:** Semis & AI infrastructure | **First bought:** 2025-04-07 | **Weight (snapshot):** 1.7% | **Return (snapshot):** -27.3%
 
 ## What the business does
 Makes the GPUs almost every AI data center runs on, plus the networking and software around them.
@@ -27,3 +27,4 @@ If the hyperscalers cut their capex plans, or the leadership situation gets wors
 - 2025-04-07: first bought during the April 2025 selloff
 - Later: added at much higher prices, which is why my average cost is above today's price
 - 2026-12-22: bought a $150 call expiring April 16, 2027, instead of more shares. I think earnings stay strong and the leadership scandal fades. I sell at +50% or -50%.
+- 2026-12-30: lowered the sell order on the call to about +29%. I would rather have a better chance at a smaller gain. Still out at -50%.

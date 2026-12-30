@@ -2,45 +2,44 @@
 
 | Positions | Invested | Cash | Unrealized return on current holdings | Winners / losers | Top 10 weight |
 |---|---|---|---|---|---|
-| 108 | 98.0% | 2.0% | +2.3% | 46 / 60 | 43.5% |
+| 89 | 94.9% | 5.1% | +2.1% | 41 / 46 | 50.8% |
 
 ### Sleeves
 
 | Sleeve | Positions | Weight | Return |
 |---|---:|---:|---:|
-| Mega-cap tech & platforms | 14 | 23.3% | +7.0% |
-| Core index & factor | 7 | 15.4% | +7.4% |
-| Semis & AI infrastructure | 17 | 12.4% | -6.5% |
-| Defense & aerospace | 14 | 9.1% | +3.9% |
-| Credit & income | 4 | 7.9% | -1.2% |
-| Defensive, income & fixed income | 12 | 5.7% | +1.9% |
-| Healthcare & biotech | 11 | 4.5% | -1.8% |
-| Power, grid & energy | 13 | 4.3% | -12.1% |
-| Financials | 4 | 3.9% | -0.3% |
-| International | 2 | 3.7% | -2.4% |
-| Cybersecurity | 4 | 3.7% | +41.4% |
-| Tactical (leveraged ETFs & options) | 2 | 2.8% | +1.7% |
-| Materials & critical minerals | 3 | 0.9% | -20.3% |
-| Industrials & other | 1 | 0.2% | -6.7% |
-| Cash (high-yield sweep) |  | 2.0% |  |
+| Core index & factor | 8 | 23.6% | +4.4% |
+| Mega-cap tech & platforms | 12 | 19.7% | +6.1% |
+| Semis & AI infrastructure | 14 | 9.1% | -1.6% |
+| Defense & aerospace | 14 | 8.8% | +3.1% |
+| International | 2 | 8.5% | -1.1% |
+| Credit & income | 4 | 7.9% | -1.3% |
+| Defensive, income & fixed income | 12 | 4.6% | +2.1% |
+| Financials | 3 | 3.6% | -1.2% |
+| Healthcare & biotech | 6 | 2.7% | +0.0% |
+| Tactical (leveraged ETFs & options) | 2 | 2.7% | -3.1% |
+| Power, grid & energy | 7 | 2.0% | -8.2% |
+| Materials & critical minerals | 3 | 0.9% | -20.2% |
+| Cybersecurity | 2 | 0.8% | +53.2% |
+| Cash (high-yield sweep) |  | 5.1% |  |
 | Crypto | 3 | 0.0% |  |
 
 ### Top 15 positions
 
 | # | Ticker | Name | Sleeve | Weight | Return |
 |---:|---|---|---|---:|---:|
-| 1 | VOO | Vanguard S&P 500 ETF | Core index & factor | 7.9% | +8.7% |
-| 2 | META | Meta Platforms | Mega-cap tech & platforms | 6.3% | +20.4% |
-| 3 | JAAA | Janus Henderson AAA CLO ETF | Credit & income | 4.9% | -0.0% |
-| 4 | SPY | SPDR S&P 500 ETF Trust | Core index & factor | 4.9% | +13.5% |
-| 5 | SPCX | SpaceX | Defense & aerospace | 4.4% | +6.5% |
-| 6 | GOOGL | Alphabet Class A | Mega-cap tech & platforms | 3.6% | -9.8% |
-| 7 | TTWO | Take-Two Interactive Software | Mega-cap tech & platforms | 3.4% | -9.5% |
-| 8 | AMZN | Amazon | Mega-cap tech & platforms | 3.1% | +20.3% |
-| 9 | VEA | Vanguard FTSE Developed Markets ETF | International | 2.8% | -3.3% |
-| 10 | NVDA | NVIDIA | Semis & AI infrastructure | 2.3% | -29.2% |
-| 11 | MSFT | Microsoft | Mega-cap tech & platforms | 1.9% | +10.2% |
-| 12 | AVGO | Broadcom | Semis & AI infrastructure | 1.9% | +9.8% |
-| 13 | PANW | Palo Alto Networks | Cybersecurity | 1.8% | +47.3% |
-| 14 | AMD | AMD | Semis & AI infrastructure | 1.6% | +31.7% |
-| 15 | JPM | JPMorgan Chase | Financials | 1.6% | +1.2% |
+| 1 | VTV | Vanguard Value ETF | Core index & factor | 8.1% | -0.0% |
+| 2 | VOO | Vanguard S&P 500 ETF | Core index & factor | 7.9% | +8.1% |
+| 3 | META | Meta Platforms | Mega-cap tech & platforms | 6.3% | +19.5% |
+| 4 | SCHY | Schwab International Dividend Equity ETF | International | 5.7% | +0.0% |
+| 5 | JAAA | Janus Henderson AAA CLO ETF | Credit & income | 5.0% | -0.0% |
+| 6 | SPY | SPDR S&P 500 ETF Trust | Core index & factor | 4.9% | +12.9% |
+| 7 | SPCX | SpaceX | Defense & aerospace | 4.0% | +5.5% |
+| 8 | TTWO | Take-Two Interactive Software | Mega-cap tech & platforms | 3.4% | -10.3% |
+| 9 | VEA | Vanguard FTSE Developed Markets ETF | International | 2.8% | -3.4% |
+| 10 | GOOGL | Alphabet Class A | Mega-cap tech & platforms | 2.7% | -13.0% |
+| 11 | AMZN | Amazon | Mega-cap tech & platforms | 2.3% | +15.8% |
+| 12 | NVDA | NVIDIA | Semis & AI infrastructure | 1.7% | -27.3% |
+| 13 | JPM | JPMorgan Chase | Financials | 1.6% | +1.0% |
+| 14 | AMD | AMD | Semis & AI infrastructure | 1.6% | +30.1% |
+| 15 | MSFT | Microsoft | Mega-cap tech & platforms | 1.5% | +5.5% |

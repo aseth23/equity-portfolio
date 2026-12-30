@@ -1,6 +1,6 @@
 # SCHY: Schwab International Dividend Equity ETF
 
-**Sleeve:** International | **First bought:** 2026-12-11 | **Weight (snapshot):** 0.7% | **Return (snapshot):** +1.4%
+**Sleeve:** International | **First bought:** 2026-12-11 | **Weight (snapshot):** 5.7% | **Return (snapshot):** +0.0%
 
 ## What it is
 About 100 high-dividend stocks outside the US, in both developed and emerging markets. The fee is 0.08% and the yield is about 3.6%.
@@ -23,3 +23,4 @@ I wouldn't, unless the dividend falls a lot. It's part of building international
 
 ## Log
 - 2026-12-11: bought my first position, 12 shares
+- 2026-12-24 and 2026-12-30: added. International is still well below my 15% target.

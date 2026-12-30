@@ -27,7 +27,7 @@ import json
 EXTRA = {}
 
 SLEEVES = {
-    "Core index & factor": "VOO SPY QQQ IWM QUAL USMV COWZ",
+    "Core index & factor": "VOO SPY QQQ IWM QUAL USMV COWZ VTV",
     "International": "VEA VXUS VWO EWJ SCHY",
     "Mega-cap tech & platforms": "MSFT AMZN META GOOGL AAPL ORCL IBM UBER SE TSLA APP PLTR DKNG TTWO ANT NFLX SNOW",
     "Semis & AI infrastructure": "NVDA AMD AVGO TSM MU INTC MRVL ASML LRCX TXN GFS UCTT COHR TTMI GLW SNPS SMH SOXX DELL CRWV NBIS NOK SMTC",
