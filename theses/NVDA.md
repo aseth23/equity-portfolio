@@ -1,6 +1,6 @@
 # NVDA: NVIDIA
 
-**Sleeve:** Semis & AI infrastructure | **First bought:** 2025-04-07 | **Weight (snapshot):** 2.5% | **Return (snapshot):** -27.2%
+**Sleeve:** Semis & AI infrastructure | **First bought:** 2025-04-07 | **Weight (snapshot):** 2.3% | **Return (snapshot):** -29.2%
 
 ## What the business does
 Makes the GPUs almost every AI data center runs on, plus the networking and software around them.

@@ -1,6 +1,6 @@
 # SPCX: SpaceX
 
-**Sleeve:** Defense & aerospace | **First bought:** 2026-06 | **Weight (snapshot):** 3.8% | **Return (snapshot):** -1.2%
+**Sleeve:** Defense & aerospace | **First bought:** 2026-06 | **Weight (snapshot):** 4.4% | **Return (snapshot):** +6.5%
 
 ## What the business does
 Rockets (Falcon 9, Starship), Starlink satellite internet, and since February 2026 it also owns xAI and X. Starlink is the money maker: about $11.4 billion of revenue in 2025, 61% of the company's total.
@@ -23,3 +23,4 @@ If Starlink growth stalls, or xAI starts eating most of the cash. I'm not adding
 
 ## Log
 - 2026-06: bought at the IPO
+- 2026-12-30: bought a $155 call expiring February 5, 2027, on a day the stock fell about 3%. I sell at +50% or -50%.

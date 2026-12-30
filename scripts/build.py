@@ -33,14 +33,14 @@ SLEEVES = {
     "Semis & AI infrastructure": "NVDA AMD AVGO TSM MU INTC MRVL ASML LRCX TXN GFS UCTT COHR TTMI GLW SNPS SMH SOXX DELL CRWV NBIS NOK SMTC",
     "Power, grid & energy": "VST BE D SO DUK XE UUUU VIST AR TE WLDN DY ACM CAT FPS VG ETN BKV",
     "Defense & aerospace": "LMT RTX HII LHX TXT GE BA HONA AIR SARO VVX KTOS ITA SPCX FLY HAWK ONDS BWXT CRS RDW KRMN",
-    "Healthcare & biotech": "AZN PFE BMY JNJ LLY ISRG NBIX VRTX ALNY BCRX PHVS SNDX GENB TEM XLV IDYA PGEN",
+    "Healthcare & biotech": "AZN PFE BMY JNJ LLY ISRG NBIX VRTX ALNY BCRX PHVS SNDX GENB TEM XLV IDYA PGEN OMDA AGIO CLDX",
     "Cybersecurity": "CRWD PANW OKTA GEN AKAM CLBT",
     "Credit & income": "JAAA JBBB ARCC OBDC EIC",
     "Financials": "JPM GS IBKR NU APO KKR BHF",
     "Materials & critical minerals": "FCX MP USAR LAC PPTA GLD",
     "Industrials & other": "DAN",
     "Quantum & crypto-linked": "RGTI QBTS QNT INFQ BTDR CIFR WULF IREN",
-    "Defensive, income & fixed income": "SCHD JEPI PG WMT WM LQD TLT BOXX SGOV VNQ KMLM DHT",
+    "Defensive, income & fixed income": "SCHD JEPI PG WMT WM LQD TLT BOXX SGOV VNQ KMLM DHT IEI",
     "Tactical (leveraged ETFs & options)": "TQQQ AMZU NVDU MUU SNXX HOOG HOOX ROBN",
 }
 SLEEVE_OF = {t: s for s, tickers in SLEEVES.items() for t in tickers.split()}
