@@ -1,6 +1,6 @@
 # SPCX: SpaceX
 
-**Sleeve:** Defense & aerospace | **First bought:** 2026-06 | **Weight (snapshot):** 4.0% | **Return (snapshot):** +5.5%
+**Sleeve:** Defense & aerospace | **First bought:** 2026-06 | **Weight (snapshot):** 4.1% | **Return (snapshot):** +7.9%
 
 ## What the business does
 Rockets (Falcon 9, Starship), Starlink satellite internet, and since February 2026 it also owns xAI and X. Starlink is the money maker: about $11.4 billion of revenue in 2025, 61% of the company's total.
